@@ -1,0 +1,127 @@
+{
+  "test_timestamp": "2018-01-10 15:35:30",
+  "row_id": 8103,
+  "common_task_times_ms": {
+    "T1": 0.46,
+    "T2": 43.74,
+    "T3": 0.01
+  },
+  "results": [
+    {
+      "placement": "A",
+      "locations": {
+        "T4": "edge",
+        "T5": "edge"
+      },
+      "actual_occupancy": 3,
+      "predicted_occupancy": 3,
+      "task_times_ms": {
+        "T4": 2187.43,
+        "T5": 1498.9,
+        "T6": 0.01
+      },
+      "success": true,
+      "policy_compliant": true,
+      "action_correct": true,
+      "error": null,
+      "reasoning": {
+        "occupancy_state": "occupied",
+        "evidence": "Occupancy detected by PIR sensors, high CO2 levels, and ambient light levels.",
+        "uncertainty": "The occupancy is not confirmed due to the presence of PIR sensors and CO2 levels."
+      },
+      "action": {
+        "lighting": "on",
+        "ventilation": "normal",
+        "explanation": "The building policy requires the lighting to be on when the room is occupied, and the ventilation to be normal when the room is occupied."
+      },
+      "total_ms": 3686.41
+    },
+    {
+      "placement": "B",
+      "locations": {
+        "T4": "edge",
+        "T5": "cloud"
+      },
+      "actual_occupancy": 3,
+      "predicted_occupancy": 3,
+      "task_times_ms": {
+        "T4": 1295.98,
+        "T5": 1456.81,
+        "T6": 0.01
+      },
+      "success": true,
+      "policy_compliant": true,
+      "action_correct": true,
+      "error": null,
+      "reasoning": {
+        "occupancy_state": "occupied",
+        "evidence": "Occupancy detected by PIR sensors, high CO2 levels, and ambient light levels.",
+        "uncertainty": "The occupancy is not confirmed due to the presence of PIR sensors and CO2 levels."
+      },
+      "action": {
+        "lighting": "on",
+        "ventilation": "normal",
+        "explanation": "Occupancy is detected (PIR sensors and CO\u2082 levels), aligning with the policy for occupied state. Lighting is set to 'on' and ventilation to 'normal' to maintain comfort and safety."
+      },
+      "total_ms": 2752.86
+    },
+    {
+      "placement": "C",
+      "locations": {
+        "T4": "cloud",
+        "T5": "edge"
+      },
+      "actual_occupancy": 3,
+      "predicted_occupancy": 3,
+      "task_times_ms": {
+        "T4": 6656.48,
+        "T5": 1666.65,
+        "T6": 0.02
+      },
+      "success": true,
+      "policy_compliant": true,
+      "action_correct": true,
+      "error": null,
+      "reasoning": {
+        "occupancy_state": "occupied",
+        "evidence": "PIR sensors (S6, S7) and CO\u2082 slope indicate human presence.",
+        "uncertainty": "Light levels vary, but sound and CO\u2082 trends confirm occupancy."
+      },
+      "action": {
+        "lighting": "on",
+        "ventilation": "normal",
+        "explanation": "The building policy requires lighting to be on when the room is occupied, and ventilation to be normal. The occupancy estimate indicates the room is occupied, so these actions are in line with the policy."
+      },
+      "total_ms": 8323.2
+    },
+    {
+      "placement": "D",
+      "locations": {
+        "T4": "cloud",
+        "T5": "cloud"
+      },
+      "actual_occupancy": 3,
+      "predicted_occupancy": 3,
+      "task_times_ms": {
+        "T4": 5722.25,
+        "T5": 7769.26,
+        "T6": 0.03
+      },
+      "success": true,
+      "policy_compliant": true,
+      "action_correct": true,
+      "error": null,
+      "reasoning": {
+        "occupancy_state": "occupied",
+        "evidence": "PIR sensors S6 and S7 detect motion, CO\u2082 levels rising steadily.",
+        "uncertainty": "No direct human presence sensor data provided; relying on indirect indicators."
+      },
+      "action": {
+        "lighting": "on",
+        "ventilation": "normal",
+        "explanation": "Occupancy detected via PIR sensors (S6, S7) and rising CO\u2082 levels. Policy requires lighting to remain on and ventilation set to normal for occupied spaces."
+      },
+      "total_ms": 13491.6
+    }
+  ]
+}

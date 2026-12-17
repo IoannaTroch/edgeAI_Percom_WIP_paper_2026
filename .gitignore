@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models/*.joblib
+results/*.csv
+!results/.gitkeep
+datasets/raw/*
+!datasets/raw/.gitkeep
+data/casas/

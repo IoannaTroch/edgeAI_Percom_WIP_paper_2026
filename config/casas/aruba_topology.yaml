@@ -1,0 +1,77 @@
+dataset: casas_aruba
+source:
+  paper: Chen et al., Sensors 2024, Table 3
+  doi: 10.3390/s24030884
+rooms:
+  bedroom_1:
+  - M001
+  - M002
+  - M003
+  - M005
+  - M006
+  - M007
+  bedroom_2:
+  - M023
+  - M024
+  bathroom_1:
+  - M029
+  - M031
+  bathroom_2:
+  - M004
+  kitchen:
+  - M015
+  - M016
+  - M017
+  - M018
+  - M019
+  living_room:
+  - M009
+  - M010
+  - M012
+  - M013
+  - M020
+  dining:
+  - M014
+  office:
+  - M025
+  - M026
+  - M027
+  - M028
+  hall_1:
+  - M008
+  hall_2:
+  - M021
+  - M022
+  front_door:
+  - M011
+  garage_door:
+  - M030
+door_sensors:
+  D001: front_door
+  D002: back_door
+  D003: bathroom_1
+  D004: garage_door
+adjacency: []
+topology_metadata:
+  status: provisional
+  unknown_connections_allowed: true
+  evidence:
+  - casas_aruba_floorplan
+  notes: Physical room connections require manual verification before enforcement.
+candidate_adjacency:
+- - kitchen
+  - dining
+- - dining
+  - living_room
+- - living_room
+  - hall_1
+- - living_room
+  - hall_2
+- - hall_1
+  - bedroom_1
+- - bedroom_1
+  - bathroom_2
+- - hall_2
+  - kitchen
+- - hall_2
+  - office

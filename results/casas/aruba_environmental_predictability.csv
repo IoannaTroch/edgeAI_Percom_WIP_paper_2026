@@ -1,0 +1,4 @@
+model,overall_accuracy,block_mean,block_sd
+Spatial,72.10,72.10,4.56
+Behavioral,74.90,74.90,4.72
+Temporal,72.40,72.40,5.40

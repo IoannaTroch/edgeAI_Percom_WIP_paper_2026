@@ -1,0 +1,20 @@
+[
+  {
+    "method": "Random",
+    "local_cases": 711,
+    "local_accuracy": 0.7229254571026723,
+    "correct": 514
+  },
+  {
+    "method": "Greedy confidence",
+    "local_cases": 711,
+    "local_accuracy": 0.8213783403656821,
+    "correct": 584
+  },
+  {
+    "method": "Context-Aware",
+    "local_cases": 711,
+    "local_accuracy": 0.8677918424753868,
+    "correct": 617
+  }
+]

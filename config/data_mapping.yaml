@@ -1,0 +1,6 @@
+# Adjust these names to match the downloaded CASAS file.
+# The loader supports CSV and tab-separated text.
+timestamp: timestamp
+sensor: sensor
+value: value
+separator: "\t"

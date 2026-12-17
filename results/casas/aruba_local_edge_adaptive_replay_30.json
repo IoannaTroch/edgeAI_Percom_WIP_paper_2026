@@ -1,0 +1,58 @@
+{
+  "evaluation": "exploratory_validation_replay",
+  "scenarios": 30,
+  "local_budget": 19,
+  "strategies": {
+    "All-Local": {
+      "correct": 17,
+      "total": 30,
+      "accuracy": 0.5666666666666667,
+      "local_decisions": 30,
+      "edge_calls": 0,
+      "mean_replayed_stage_seconds": 6.487340821574131e-07,
+      "cloud_calls": 0
+    },
+    "All-Edge": {
+      "correct": 17,
+      "total": 30,
+      "accuracy": 0.5666666666666667,
+      "local_decisions": 0,
+      "edge_calls": 30,
+      "mean_replayed_stage_seconds": 1.3004801527703724,
+      "cloud_calls": 0
+    },
+    "Random": {
+      "correct": 17,
+      "total": 30,
+      "accuracy": 0.5666666666666667,
+      "local_decisions": 19,
+      "edge_calls": 11,
+      "mean_replayed_stage_seconds": 0.43637574033443044,
+      "cloud_calls": 0
+    },
+    "Greedy": {
+      "correct": 16,
+      "total": 30,
+      "accuracy": 0.5333333333333333,
+      "local_decisions": 19,
+      "edge_calls": 11,
+      "mean_replayed_stage_seconds": 0.43255763486862026,
+      "cloud_calls": 0
+    },
+    "Context-Aware": {
+      "correct": 17,
+      "total": 30,
+      "accuracy": 0.5666666666666667,
+      "local_decisions": 19,
+      "edge_calls": 11,
+      "mean_replayed_stage_seconds": 0.43864789593499154,
+      "cloud_calls": 0
+    }
+  },
+  "all_cloud_reference": {
+    "correct": 17,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 30,
+    "mean_recorded_stage_seconds": 7.037004198667516
+  }
+}

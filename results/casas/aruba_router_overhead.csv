@@ -1,0 +1,3 @@
+router,measurements,mean_us,median_us,p95_us,decisions_per_second_estimated
+Confidence-only,30000,0.23072266666666666,0.25,0.25,4334207.8801678205
+Context-aware,30000,0.5969155333333334,0.625,0.667,1675278.9032239402

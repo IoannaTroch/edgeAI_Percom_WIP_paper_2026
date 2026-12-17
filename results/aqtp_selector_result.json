@@ -1,0 +1,58 @@
+{
+  "target_accuracy": 0.9,
+  "confidence": 0.95,
+  "exploratory_threshold": 0.8,
+  "exploratory_choice": "B",
+  "certified_feasible": false,
+  "certification_note": "The pilot does not independently certify P(workflow accuracy >= 0.90) >= 0.95.",
+  "results": [
+    {
+      "placement": "A",
+      "description": "Edge T4 / Edge T5",
+      "trials": 12,
+      "completed": 12,
+      "correct": 10,
+      "observed_accuracy": 0.8333333333333334,
+      "completion_rate": 1.0,
+      "mean_wall_ms": 3994.3966666666665,
+      "accuracy_lower_bound": 0.5618945648846887,
+      "version": "V2"
+    },
+    {
+      "placement": "B",
+      "description": "Edge T4 / Cloud T5",
+      "trials": 12,
+      "completed": 12,
+      "correct": 10,
+      "observed_accuracy": 0.8333333333333334,
+      "completion_rate": 1.0,
+      "mean_wall_ms": 3710.5166666666664,
+      "accuracy_lower_bound": 0.5618945648846887,
+      "version": "V2"
+    },
+    {
+      "placement": "C",
+      "description": "Cloud T4 / Edge T5",
+      "trials": 12,
+      "completed": 12,
+      "correct": 8,
+      "observed_accuracy": 0.6666666666666666,
+      "completion_rate": 1.0,
+      "mean_wall_ms": 9258.698333333334,
+      "accuracy_lower_bound": 0.3908623017709634,
+      "version": "V2"
+    },
+    {
+      "placement": "D",
+      "description": "Cloud T4 / Cloud T5",
+      "trials": 12,
+      "completed": 12,
+      "correct": 9,
+      "observed_accuracy": 0.75,
+      "completion_rate": 1.0,
+      "mean_wall_ms": 13385.404166666667,
+      "accuracy_lower_bound": 0.4726733964396566,
+      "version": "V1 (historical)"
+    }
+  ]
+}

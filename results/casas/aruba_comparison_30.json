@@ -1,0 +1,68 @@
+{
+  "evaluation": "development_pilot_validation_period",
+  "timing": "precomputed_context_execution_stage_only",
+  "cloud_timing_includes_rate_limit_wait": true,
+  "cloud_budget_for_routing_policies": 11,
+  "results": [
+    {
+      "method": "Local statistical",
+      "scenarios": 30,
+      "correct": 17,
+      "accuracy": 0.5666666666666667,
+      "mean_execution_s": 6.487340821574131e-07,
+      "p95_execution_s": 3.416993422433734e-06,
+      "cloud_calls_total": 0,
+      "cloud_calls_per_task": 0.0
+    },
+    {
+      "method": "All-Edge LLM",
+      "scenarios": 30,
+      "correct": 17,
+      "accuracy": 0.5666666666666667,
+      "mean_execution_s": 1.3004801527703724,
+      "p95_execution_s": 1.6802387080097105,
+      "cloud_calls_total": 0,
+      "cloud_calls_per_task": 0.0
+    },
+    {
+      "method": "All-Cloud LLM",
+      "scenarios": 30,
+      "correct": 17,
+      "accuracy": 0.5666666666666667,
+      "mean_execution_s": 7.037004198667516,
+      "p95_execution_s": 7.636179666995304,
+      "cloud_calls_total": 30,
+      "cloud_calls_per_task": 1.0
+    },
+    {
+      "method": "Random",
+      "scenarios": 30,
+      "correct": 18,
+      "accuracy": 0.6,
+      "mean_execution_s": 2.293661962566936,
+      "p95_execution_s": 7.631132917013019,
+      "cloud_calls_total": 11,
+      "cloud_calls_per_task": 0.36666666666666664
+    },
+    {
+      "method": "Greedy",
+      "scenarios": 30,
+      "correct": 16,
+      "accuracy": 0.5333333333333333,
+      "mean_execution_s": 2.519884254300268,
+      "p95_execution_s": 7.631132917013019,
+      "cloud_calls_total": 11,
+      "cloud_calls_per_task": 0.36666666666666664
+    },
+    {
+      "method": "Context-Aware",
+      "scenarios": 30,
+      "correct": 17,
+      "accuracy": 0.5666666666666667,
+      "mean_execution_s": 2.7511943765343556,
+      "p95_execution_s": 7.631132917013019,
+      "cloud_calls_total": 11,
+      "cloud_calls_per_task": 0.36666666666666664
+    }
+  ]
+}

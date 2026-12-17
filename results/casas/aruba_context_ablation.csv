@@ -1,0 +1,5 @@
+method,selected,coverage_pct,correct,accuracy_pct
+Spatial confidence,711,71.1,591,83.12236286919831
++ Behavioral agreement,711,71.1,617,86.77918424753868
++ Temporal agreement,711,71.1,591,83.12236286919831
++ Behavioral + Temporal,711,71.1,614,86.35724331926863

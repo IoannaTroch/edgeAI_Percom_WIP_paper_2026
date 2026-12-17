@@ -1,0 +1,37 @@
+CASAS Aruba: Chronological next-sensor prediction
+Date: 2026-11-12
+
+Preprocessing:
+- Motion ON events only
+- Consecutive duplicate sensor activations collapsed
+- 70% training, 10% validation, 20% held-out testing
+- Test transitions: 105090
+
+One-sensor baseline:
+Overall accuracy: 41.75%
+Same-room accuracy: 52.53%
+Cross-room accuracy: 22.93%
+
+Two-sensor context model:
+Minimum sequence support: 10 (chosen on validation data)
+Overall accuracy: 48.71%
+Same-room accuracy: 58.35%
+Cross-room accuracy: 31.86%
+
+Note: This experiment uses temporal sensor context, not a physical topology graph.
+
+Timing-aware model:
+Timing bins: <0.5s, <2s, <5s, <15s, <60s, >=60s
+Minimum timing-pattern support: 20 (selected on validation)
+Overall accuracy: 48.93%
+Same-room accuracy: 57.25%
+Cross-room accuracy: 34.39%
+
+Comparison with original one-sensor baseline:
+Overall improvement: +7.18 percentage points
+Cross-room improvement: +11.46 percentage points
+
+Note: Timing-aware model uses the previous two sensors and their
+elapsed time. No physical room-adjacency constraints are used yet.
+The evaluation includes the first test event with preceding context
+from the training period; test slice contains 105090 internal transitions.

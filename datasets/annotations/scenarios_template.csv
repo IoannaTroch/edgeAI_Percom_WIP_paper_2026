@@ -1,0 +1,2 @@
+scenario_id,group_id,start_time,end_time,expected_context,expected_situation,expected_action,notes
+scenario_001,home_01,2024-01-01T08:00:00,2024-01-01T08:10:00,person_at_home,morning_activity,none,Replace with a real annotated window

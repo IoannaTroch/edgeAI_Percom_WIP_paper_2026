@@ -1,0 +1,70 @@
+{
+  "model": "ministral-3-8b-instruct-2512",
+  "timestamp": "2018-01-10 15:35:30",
+  "actual_occupancy": 3,
+  "predicted_occupancy": 3,
+  "occupancy_correct": true,
+  "reasoning": {
+    "occupancy_interpretation": "likely_occupied",
+    "reasoning": {
+      "evidence": {
+        "PIR_sensors": "All PIR sensors (S6, S7) indicate occupancy (1.0).",
+        "CO2_trend": "CO2 level (370 ppm) is stable but rising slightly (slope: 0.769), suggesting recent or ongoing occupancy.",
+        "lighting": "Mixed lighting levels (low in S1/S2, moderate in S3/S4) align with partial occupancy or recent activity.",
+        "sound": "Low sound levels (0.08\u20130.36) are consistent with minimal movement or background noise, not contradictory to occupancy."
+      },
+      "policy_compliance": {
+        "lighting": "Partial compliance\u2014some zones (S1/S2) are dim, but policy allows flexibility if occupancy is confirmed.",
+        "ventilation": "Fully compliant (normal mode)."
+      },
+      "uncertainty": "Occupancy estimate (3) is low for PIR-triggered zones, but sensor data strongly supports occupancy."
+    }
+  },
+  "recommended_action": {
+    "lighting": "on",
+    "ventilation": "normal",
+    "explanation": "The occupancy is confirmed by PIR sensors, CO\u2082 trend, and lighting alignment with partial activity. Policy requires lighting to be 'on' and ventilation to 'normal' for occupied spaces."
+  },
+  "validation": {
+    "valid_format": true,
+    "policy_compliant": true,
+    "approved": true,
+    "expected_actions": {
+      "lighting": "on",
+      "ventilation": "normal"
+    }
+  },
+  "task_metrics": [
+    {
+      "task": "T1_preprocessing",
+      "location": "edge",
+      "duration_ms": 0.35
+    },
+    {
+      "task": "T2_occupancy_estimation",
+      "location": "edge",
+      "duration_ms": 41.35
+    },
+    {
+      "task": "T3_context_retrieval",
+      "location": "edge",
+      "duration_ms": 0.0
+    },
+    {
+      "task": "T4_situation_reasoning",
+      "location": "cloud",
+      "duration_ms": 1241.47
+    },
+    {
+      "task": "T5_action_selection",
+      "location": "cloud",
+      "duration_ms": 729.87
+    },
+    {
+      "task": "T6_action_validation",
+      "location": "edge",
+      "duration_ms": 0.01
+    }
+  ],
+  "total_duration_ms": 2013.4
+}

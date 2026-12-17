@@ -1,0 +1,4 @@
+strategy,mean_us,std_us,mean_selected,rounds,scenarios_per_round
+Random,0.0638,0.0006,711.1,30,1000
+Confidence-only,0.1724,0.0015,785,30,1000
+Context-aware,0.2688,0.001,711,30,1000

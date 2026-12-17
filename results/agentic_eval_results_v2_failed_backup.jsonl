@@ -1,0 +1,4 @@
+{"observation_id": 0, "placement": "A", "run_completed": false, "latency_seconds": 3.56, "error": "KeyError: 'feedback'"}
+{"observation_id": 0, "placement": "B", "run_completed": false, "latency_seconds": 1.098, "error": "KeyError: 'feedback'"}
+{"observation_id": 0, "placement": "C", "run_completed": false, "latency_seconds": 1.108, "error": "KeyError: 'feedback'"}
+{"observation_id": 0, "placement": "D", "run_completed": false, "latency_seconds": 7.184, "error": "KeyError: 'feedback'"}

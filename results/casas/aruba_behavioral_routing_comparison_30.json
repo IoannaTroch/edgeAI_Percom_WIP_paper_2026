@@ -1,0 +1,51 @@
+[
+  {
+    "method": "Spatial baseline",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 0
+  },
+  {
+    "method": "Behavioral baseline",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 0
+  },
+  {
+    "method": "All-Edge LLM",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 0
+  },
+  {
+    "method": "All-Cloud LLM",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 30
+  },
+  {
+    "method": "Random",
+    "correct": 18,
+    "total": 30,
+    "accuracy": 0.6,
+    "cloud_calls": 11
+  },
+  {
+    "method": "Greedy",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 11
+  },
+  {
+    "method": "Context-Aware",
+    "correct": 17,
+    "total": 30,
+    "accuracy": 0.5666666666666667,
+    "cloud_calls": 11
+  }
+]
